@@ -16,11 +16,23 @@ To write a Python program that accepts a string and removes the character at a s
 
 ## 💻 Program
 
-<img width="483" height="300" alt="Screenshot 2026-12-10 105630" src="https://github.com/user-attachments/assets/47098175-aa45-4501-97ac-cf1f7278bbde" />
+```
+def remove(s):
+    n = int(input("Enter index to remove: "))
+    a = ""
+    for i in range(len(s)):
+        if i != n:
+            a += s[i]
+    return a
+
+text = input("Enter a string: ")
+print(remove(text))
+```
 
 ## Output
 
-<img width="316" height="95" alt="Screenshot 2026-12-10 105636" src="https://github.com/user-attachments/assets/fb1cfb29-2f41-42de-acb8-b1972b1c451f" />
+<img width="1205" height="605" alt="image" src="https://github.com/user-attachments/assets/96e91477-3fa0-41c5-bb7a-90d53d6d1f68" />
+
 
 ## Result
 Thus, the Python program to remove the character at a specified index from a string was written and executed successfully, and the output was verified.
