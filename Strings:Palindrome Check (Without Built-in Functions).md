@@ -13,11 +13,20 @@ To write a Python program to check whether the string `"google"` is a **palindro
 
 ## 🧾 Program
 
-<img width="450" height="179" alt="Screenshot 2026-12-10 105751" src="https://github.com/user-attachments/assets/84927b0c-9b34-4dd0-9710-84576da040e8" />
+```
+text = "google"
+rev = text[::-1]
+
+if text == rev:
+    print("Palindrome")
+else:
+    print("Not a palindrome")
+```
 
 ## Output
 
-<img width="307" height="49" alt="Screenshot 2026-12-10 105757" src="https://github.com/user-attachments/assets/1c3d4599-0bc0-4f40-bb37-ebae75af61cc" />
+<img width="1265" height="527" alt="image" src="https://github.com/user-attachments/assets/bab92210-5390-40e7-b363-d69db1bbde8c" />
+
 
 ## Result
 Thus, the Python program to check whether the string "google" is a palindrome was written and executed successfully, and the output was verified.
